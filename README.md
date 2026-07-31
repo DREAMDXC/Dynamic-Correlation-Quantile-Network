@@ -1,7 +1,7 @@
 ## 👨‍💻 Project Overview
 
 This repository contains the official implementation of the paper:
-**Xiaochong Dong, Yilin Liu, Xuemin Zhang, Shengwei Mei. A Data-driven Dynamic Temporal Correlation Modeling Framework for Renewable Energy Scenario Generation. *IEEE Transactions on Sustainable Energy*, Under Review.**
+**Xiaochong Dong, Yilin Liu, Xuemin Zhang, Shengwei Mei. A Data-driven Dynamic Temporal Correlation Modeling Framework for Renewable Energy Scenario Generation. *IEEE Transactions on Sustainable Energy*, 2026, 17(2):1048-1058.**
 It is a novel framework for short-term renewable energy scenario generation.
 
 ## 🏆 **Key Innovations**
